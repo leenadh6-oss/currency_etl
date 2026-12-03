@@ -28,5 +28,5 @@ jobs:
 
       - name: Run Currency ETL Pipeline
         env:
-          DATABASE_URL: ${{ secrets.SUPABASE_DB_URL }}
+          DATABASE_URL: ${{ secrets.PASSWORD }}
         run: python run_pipeline.py
